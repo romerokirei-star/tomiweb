@@ -1,452 +1,144 @@
-:root {
-  --black: #050505;
-  --ink: #0b0b0b;
-  --gold: #ffca00;
-  --gold-deep: #cc9200;
-  --white: #f7f7f5;
-  --content: 1180px;
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+:root{--bg:#080808;--surface:#12120f;--text:#f8f6ef;--muted:#b9b7ad;--accent:#ffca00;--line:#35352c;--sans:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;--serif:"Hiragino Mincho ProN","Yu Mincho",serif;--content:1200px;--space:clamp(22px,5vw,72px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.8}img{display:block;max-width:100%;height:auto}figure,p,h1,h2,h3{margin:0}button,a,input,summary{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}button,summary,a{touch-action:manipulation}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}:focus-visible{outline:3px solid var(--accent);outline-offset:5px}.wrap{width:min(var(--content),calc(100% - var(--space)*2));margin-inline:auto}.skip-link{position:fixed;top:-100px;left:12px;z-index:100;background:var(--accent);color:#080808;padding:12px}.skip-link:focus{top:12px}.version-bar{display:flex;align-items:center;justify-content:center;gap:36px;background:#e8e8e5;color:#333;font:12px/1.4 var(--sans);padding:9px 16px}.version-label{font-weight:600}.version-bar nav{display:flex;gap:6px}.version-bar a{padding:7px 12px;border-radius:3px;white-space:nowrap}.version-bar a[aria-current]{background:#222;color:#fff}.version-bar a:hover{background:#ccc;color:#111}.version-bar a:focus-visible{outline-color:#333}.site-header{position:sticky;top:0;z-index:20;background:#080808;color:#f8f6ef;border-bottom:1px solid #35352c}.header-inner{min-height:96px;width:min(var(--content),calc(100% - var(--space)*2));margin:auto;display:flex;align-items:center;justify-content:space-between;gap:32px}.brand{width:146px;flex-shrink:0}.main-nav{display:flex;align-items:center;gap:32px;font-size:13px;font-weight:600;letter-spacing:.06em}.main-nav>a:not(.button){padding:15px 0}.main-nav>a:not(.button):hover{color:#ffca00}.button{display:inline-flex;align-items:center;justify-content:space-between;gap:36px;min-height:54px;padding:13px 25px;background:var(--accent);color:#080808;border:1px solid var(--accent);font-size:14px;letter-spacing:.07em;font-weight:700;transition:background .2s,transform .2s}.button:hover{background:#ffdc51;transform:translateY(-2px)}.shop-button{min-height:46px;padding:10px 18px;gap:18px;font-size:12px}.nav-toggle{display:none}.intro{display:grid;grid-template-columns:1fr 1.15fr;gap:50px;align-items:center;padding-block:58px 70px}.intro h1{font-size:clamp(32px,4.1vw,58px);line-height:1.6;font-weight:750;letter-spacing:.025em;white-space:nowrap}.intro-copy p{font-size:15px;line-height:2;letter-spacing:.1em;color:var(--muted);margin:22px 0 32px}.intro-photo{min-width:0}.intro-photo img{width:100%;height:480px;object-fit:cover;object-position:center}.craft-section{border-block:1px solid var(--line);background:var(--surface)}.craft-grid{display:grid;grid-template-columns:1.15fr .85fr 1fr;align-items:center;gap:48px;padding-block:52px}.craft-photo img{width:100%;max-height:270px;object-fit:contain}.craft-copy h2{font-size:30px;line-height:1.7;letter-spacing:.1em;font-weight:600}.craft-copy p{margin-top:18px;font-size:13px;color:var(--muted)}.pork-copy{border-left:1px solid var(--line);padding-left:40px}.pork-copy img{width:155px;margin-bottom:20px}.pork-copy p{font-size:13px;line-height:2;color:var(--muted)}.menu-section{padding-block:85px}.section-title{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:34px}.section-title h2,.section-heading h2{font-size:32px;font-weight:600;letter-spacing:.12em}.dish-strip{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent;padding-bottom:18px}.dish-strip figure{flex:0 0 150px;scroll-snap-align:start}.dish-strip img{width:150px;height:150px;object-fit:cover}.dish-strip figcaption{margin-top:12px;font-size:12px;color:var(--muted);letter-spacing:.07em}.menu-heading{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:44px 0 24px}.menu-heading h3{font-size:21px;letter-spacing:.1em;font-weight:500}.menu-heading p{font-size:12px;color:var(--muted)}.menu-pair{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:940px;margin:auto}.menu-zoom{display:block;padding:0;border:0;background:transparent;cursor:zoom-in;width:100%;transition:opacity .2s}.menu-zoom:hover{opacity:.85}.menu-zoom img{width:100%;height:auto}.spirits{margin-block:60px 80px}summary{cursor:pointer}.details-body{padding:10px 0 36px}.feature-poster{max-width:440px;margin:auto}.poster-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}.wine>.section-heading{border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:24px}.wine__lead{font-size:14px;color:var(--muted);margin-bottom:36px}.wine-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}.wine-card{display:grid;grid-template-columns:110px 1fr;column-gap:30px;align-items:start}.wine-card h3{grid-column:1/-1;font-family:Georgia,serif;font-weight:400;font-size:25px;line-height:1.4;margin-bottom:28px}.wine-card>img{width:110px;height:330px;object-fit:contain}.wine-card__copy{font-size:12px;line-height:1.85;color:var(--muted)}.wine-card__copy p{margin-bottom:18px}.wine-card__copy br{display:none}.wine-card__copy strong{color:var(--text);font-weight:500}.wine-card__copy strong::before{content:"";display:block}.wine-card__price{color:var(--text);font-size:15px}.wine-card__price br{display:block}.wine__note{font-size:13px;color:var(--muted);margin-top:35px;padding-top:22px;border-top:1px solid var(--line)}.visit{padding-block:0 80px}.visit-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}.shop-photo{width:100%;height:410px;object-fit:cover}.visit-logo{width:220px;margin-bottom:15px}.visit-copy p{font-size:14px;color:var(--muted);line-height:2}.text-link{display:flex;align-items:center;justify-content:space-between;max-width:310px;gap:30px;padding-block:14px;border-bottom:1px solid var(--line);font-size:14px}.text-link:hover{color:var(--accent)}.text-link:first-of-type{margin-top:15px}.site-footer{background:#ffca00;color:#080808}.footer-inner{width:min(var(--content),calc(100% - var(--space)*2));margin:auto;padding:50px 0;display:grid;grid-template-columns:1.2fr 1fr;gap:16px 80px;align-items:start}.contact-block p{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px;font-size:13px;max-width:470px}.contact-block p svg{width:20px;height:24px}.icon-fill{fill:currentColor;stroke:none}.footer-logo{width:160px;margin:24px 0 0}.hours-block{display:grid;grid-template-columns:26px 1fr;gap:16px}.hours-block h2{font-size:22px;letter-spacing:.1em;margin-bottom:15px}.hours-block__icon{margin-top:6px}.hours-list{margin:0;font-size:13px}.hours-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:12px 0;border-bottom:1px solid #b18c27}.hours-row dd{margin:0}.social-links{display:flex;gap:12px}.social-links a{width:44px;height:44px;display:grid;place-items:center}.social-links .icon-cut{fill:#ffca00;stroke:none}.copyright{border-top:1px solid #b18c27;padding:15px var(--space);font-size:11px;text-align:center;letter-spacing:.1em}.archive{padding-block:26px;display:flex;align-items:start;justify-content:space-between;gap:20px;font-size:12px;color:var(--muted)}.archive details{max-width:70%}.archive details img{margin-top:16px;max-width:150px}.archive details p{margin-top:12px}.archive>a{display:flex;align-items:center;gap:15px}.archive>a svg{transform:rotate(-90deg);width:16px}.menu-lightbox{width:min(1000px,96vw);max-width:96vw;max-height:94dvh;padding:0;border:1px solid #777;background:#111;color:#fff;overflow:hidden}.menu-lightbox::backdrop{background:#000d;backdrop-filter:blur(4px)}.lightbox-toolbar{display:flex;align-items:center;gap:18px;padding:10px 16px;border-bottom:1px solid #555}.lightbox-toolbar p{font-size:12px;flex:1}.lightbox-toolbar a{font-size:12px;text-decoration:underline}.lightbox-toolbar button{display:flex;gap:12px;align-items:center;padding:8px 12px;border:1px solid #777;background:#111;color:#fff;font-size:13px;min-height:44px;white-space:nowrap}.lightbox-toolbar button span{font-size:24px;line-height:1}.lightbox-scroll{max-height:calc(94dvh - 70px);overflow:auto;overscroll-behavior:contain}.menu-lightbox__image{width:100%;height:auto}body:has(dialog[open]){overflow:hidden}
+/* 02 — Composición editorial sobre papel{--bg:#f3eee3;--surface:#eae4d8;--text:#181713;--muted:#625d52;--accent:#d6ad37;--line:#c8c0b0}
+/* 03 — Cartel tipográfico y bandas de color. */
+.version-3{--surface:#ffca00}.version-3 .intro{display:flex;flex-direction:column;align-items:stretch;gap:36px;padding-block:42px 0;width:100%}.version-3 .intro-copy{width:min(var(--content),calc(100% - var(--space)*2));margin:auto;display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px 30px}.version-3 .intro h1{font-size:clamp(44px,6.9vw,96px);line-height:1.4;letter-spacing:-.045em;color:var(--accent);grid-column:1/-1}.version-3 .intro-copy p{margin:0;font-size:15px;align-self:center}.version-3 .intro-photo img{height:370px;object-position:center 55%}.version-3 .craft-section{color:#080808;border:0}.version-3 .craft-grid{padding-block:36px;grid-template-columns:1fr 1fr 1fr;gap:36px}.version-3 .craft-copy{grid-column:1;grid-row:1}.version-3 .craft-photo{grid-column:2;grid-row:1}.version-3 .craft-copy p,.version-3 .pork-copy p{color:#302900}.version-3 .pork-copy{border-color:#ae8a00}.version-3 .craft-copy h2{font-size:32px;font-weight:800}.version-3 .pork-copy img{background:#080808;padding:8px;width:150px}.version-3 .section-title h2,.version-3 .section-heading h2{font-size:38px;font-weight:800}.version-3 .section-title,.version-3 .wine>.section-heading{border-color:var(--accent)}.version-3 .button{border-radius:4px}.version-3 .visit{padding-top:20px}
+@media(min-width:1600px){.intro-photo img{height:520px}}
+@media(max-width:1050px){.main-nav{gap:20px;font-size:12px}.header-inner{gap:24px}.brand{width:120px}.intro{gap:30px}.intro h1{font-size:clamp(30px,4.1vw,44px)}.intro-photo img{height:390px}.craft-grid{gap:26px}.pork-copy{padding-left:24px}.wine-grid{gap:32px}.wine-card{grid-template-columns:90px 1fr;gap:22px}.wine-card>img{width:90px}.footer-inner{gap:20px 40px}.visit-grid{gap:35px}}
+@media(max-width:800px){html{scroll-padding-top:90px}.version-label{display:none}.header-inner{min-height:78px}.brand{width:115px}.nav-toggle{display:flex;align-items:center;gap:12px;border:1px solid #555;background:transparent;color:#ffca00;padding:10px 12px;font-size:12px;min-height:44px}.main-nav{display:none;position:absolute;top:100%;left:0;right:0;padding:16px var(--space) 24px;background:#080808;border-bottom:1px solid #555}.main-nav.is-open{display:flex;align-items:stretch;flex-direction:column;gap:8px}.main-nav>a:not(.button){border-bottom:1px solid #333}.main-nav .shop-button{margin-top:8px}.intro{gap:28px;padding-block:32px 44px}.intro h1{font-size:clamp(27px,4.2vw,36px)}.intro-photo img{height:350px}.intro-copy p{font-size:13px;margin-block:16px 22px}.button{gap:20px;padding-inline:18px;font-size:13px}.craft-grid{grid-template-columns:1fr 1fr;gap:28px;padding-block:36px}.pork-copy{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);padding:24px 0 0;display:flex;gap:28px;align-items:center}.pork-copy img{width:130px;flex-shrink:0;margin:0}.craft-copy h2{font-size:28px}.pork-copy p{max-width:420px}.menu-section{padding-block:54px}.wine-grid{gap:46px;grid-template-columns:1fr}.wine-card{grid-template-columns:130px 1fr;gap:0 32px}.wine-card h3{font-size:25px}.wine-card>img{width:130px;height:300px}.wine-card__copy{font-size:14px}.menu-pair{gap:20px}.spirits{margin-block:40px 52px}.visit-grid{gap:28px;grid-template-columns:1fr 1fr}.shop-photo{height:350px}.visit-logo{width:180px}.visit-copy p{font-size:12px}.footer-inner{grid-template-columns:1fr;gap:30px}.hours-block{max-width:470px}.footer-logo{display:none}.version-3 .intro-copy{grid-template-columns:1fr}.version-3 .intro h1{font-size:clamp(44px,7vw,66px)}.version-3 .intro-copy .button{grid-column:1;width:fit-content;margin-top:12px}.version-3 .intro-photo img{height:290px}.version-3 .craft-grid{grid-template-columns:1fr 1fr}.version-3 .pork-copy{grid-column:1/-1;gap:28px;border-top:1px solid #ae8a00}}
+@media(max-width:560px){:root{--space:22px}.version-bar{padding:7px 6px}.version-bar nav{gap:2px;justify-content:center;width:100%}.version-bar a{padding:8px 9px;font-size:11px}.header-inner{min-height:74px}.brand{width:110px}.intro{display:flex;flex-direction:column;align-items:stretch;gap:28px;padding-block:30px 38px}.intro h1{font-size:clamp(29px,7.5vw,41px);line-height:1.65;letter-spacing:0;white-space:normal}.intro-copy p{font-size:13px;margin:16px 0 22px}.intro-photo img{height:auto;aspect-ratio:1.35;object-fit:cover}.intro .button{width:100%;min-height:50px}.craft-grid{grid-template-columns:1fr;gap:24px;padding-block:32px}.craft-photo,.craft-copy{grid-column:auto;grid-row:auto}.craft-photo img{max-height:230px}.craft-copy h2{font-size:27px}.craft-copy h2 br{display:none}.craft-copy p{margin-top:12px}.pork-copy{gap:22px;padding:25px 0 0;align-items:start}.pork-copy img{width:100px}.pork-copy p{font-size:12px}.menu-section{padding-block:42px}.section-title{margin-bottom:24px;padding-bottom:18px}.section-title h2,.section-heading h2,.version-3 .section-title h2,.version-3 .section-heading h2{font-size:27px}.dish-strip{gap:14px}.menu-heading{display:block;margin-top:28px}.menu-heading h3{font-size:20px}.menu-heading p{margin-top:8px}.menu-pair{grid-template-columns:1fr;gap:24px}.poster-trio{grid-template-columns:1fr;gap:24px;max-width:380px;margin:auto}.wine__lead{font-size:13px}.wine-card{grid-template-columns:85px 1fr;gap:0 20px}.wine-card h3{font-size:23px;margin-bottom:22px}.wine-card>img{width:85px;height:275px}.wine-card__copy{font-size:12px}.wine__note{font-size:12px}.visit{padding-bottom:42px}.visit-grid{grid-template-columns:1fr;gap:22px}.shop-photo{height:auto;aspect-ratio:1.4;object-position:center}.visit-logo{width:170px;margin-bottom:15px}.visit-copy p{font-size:13px}.text-link{max-width:none}.footer-inner{padding-block:32px;gap:22px}.contact-block p{font-size:12px}.hours-block{gap:12px;grid-template-columns:22px 1fr}.hours-list{font-size:12px}.hours-row{gap:15px}.archive{font-size:10px;gap:16px;padding-block:20px}.archive>a{gap:6px}.archive>a svg{width:13px}.archive details{max-width:65%}.lightbox-toolbar{gap:12px;padding:8px}.lightbox-toolbar p{display:none}.lightbox-toolbar a{margin-right:auto}.version-3 .intro{padding:25px 0 0;gap:26px}.version-3 .intro h1{font-size:clamp(33px,8.8vw,48px);line-height:1.5;letter-spacing:-.035em}.version-3 .intro-copy{display:block}.version-3 .intro-copy p{margin-top:16px}.version-3 .intro-copy .button{width:100%;margin-top:0}.version-3 .intro-photo img{height:240px;aspect-ratio:auto}.version-3 .craft-grid{grid-template-columns:1fr;gap:22px}.version-3 .craft-photo,.version-3 .craft-copy{grid-column:auto;grid-row:auto}.version-3 .craft-copy h2{font-size:27px}.version-3 .pork-copy{grid-column:auto;gap:22px}.version-3 .pork-copy img{width:110px}.version-3 .visit{padding-top:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+/* Corrección de portada: únicamente el logotipo original, sin fotografía. */
+.intro-photo.brand-stage{display:grid;place-items:center;background:#000;min-height:390px;padding:36px}
+.intro-photo.brand-stage img{width:100%;height:auto;max-height:350px;object-fit:contain;object-position:center}
+.version-1 .intro-photo.brand-stage{background:transparent;padding:20px}
+.version-3 .intro{display:grid;grid-template-columns:1.1fr 1fr;width:min(var(--content),calc(100% - var(--space)*2));gap:60px;padding-block:48px 62px;align-items:center}
+.version-3 .intro-copy{width:100%;display:block;grid-column:2;grid-row:1}
+.version-3 .intro h1{font-size:clamp(29px,3.4vw,48px);letter-spacing:0;line-height:1.6}
+.version-3 .intro-copy p{margin:20px 0 26px;font-size:14px}
+.version-3 .intro-copy .button{width:fit-content}
+.version-3 .intro-photo.brand-stage{grid-column:1;grid-row:1;background:transparent;padding:0;min-height:340px}
+.version-3 .intro-photo.brand-stage img{height:auto;max-height:380px}
+@media(max-width:1050px){.intro-photo.brand-stage{min-height:320px;padding:24px}.version-3 .intro{gap:32px}.version-3 .intro h1{font-size:32px}}
+@media(max-width:800px){.intro-photo.brand-stage{min-height:260px;padding:20px}.version-3 .intro{gap:30px}.version-3 .intro h1{font-size:28px}.version-3 .intro-photo.brand-stage{min-height:260px}}
+@media(max-width:560px){.intro{gap:16px}.intro-photo.brand-stage{order:-1;min-height:0;padding:20px 24px}.intro-photo.brand-stage img{height:auto;aspect-ratio:auto;max-height:190px}.version-1 .intro-photo.brand-stage{padding:0 28px 10px}.version-3 .intro{display:flex;width:min(var(--content),calc(100% - var(--space)*2));gap:22px;padding-block:26px 36px}.version-3 .intro h1{font-size:clamp(29px,7.5vw,40px)}.version-3 .intro-photo.brand-stage{min-height:0;padding:8px 20px}.version-3 .intro-photo.brand-stage img{max-height:210px;height:auto}.version-3 .intro-copy .button{width:100%}.version-3 .intro-copy p{margin:16px 0 22px}}
+/* Revisión basada en el original: negro puro, lectura y composición continua. */
+:root{--bg:#000;--surface:#000;--text:#fff7d5;--muted:#ddd8c7;--line:#50431c}
+body{font-size:16px;background:#000}
+.site-header{background:#000}
+.intro-copy p,.version-3 .intro-copy p{font-size:17px;line-height:1.95}
+.intro-photo.brand-stage,.version-1 .intro-photo.brand-stage,.version-3 .intro-photo.brand-stage{background:#000}
+.version-3{--surface:#000}
+.craft{background:#000;padding-block:10px 0}
+.craft__inner{position:relative;width:min(1280px,100%);height:530px;margin:auto;overflow:hidden}
+.craft__message{position:absolute;left:5%;top:155px;width:43%;z-index:2}
+.craft__hands{position:absolute;top:0;right:0;width:48%;max-width:590px}
+.craft__plate{position:absolute;right:1%;bottom:20px;width:53%;max-width:680px}
+.photo-band{width:100%;height:350px;background-repeat:no-repeat;background-size:cover;background-attachment:fixed}
+.photo-band--shop{background-image:url('assets/shop.webp');background-position:center 58%}
+.photo-band--gyoza{height:320px;background-image:url('assets/gyozas.webp');background-position:center 49%}
+.ingredients{background:#000}
+.ingredients__inner{width:min(1080px,calc(100% - var(--space)*2));margin:auto;display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:70px;padding-block:65px}
+.ingredients__mark{width:320px;justify-self:center}
+.ingredients__copy{width:100%}
+.patterned{position:relative;isolation:isolate;background:#000;overflow:hidden;border-top:2px solid #b68a00}
+.patterned::before,.patterned::after{content:"";position:absolute;top:0;bottom:0;width:clamp(20px,9vw,180px);pointer-events:none;z-index:-1;opacity:.6;background:linear-gradient(30deg,transparent 48.5%,#7c5e153b 49%,#7c5e153b 50%,transparent 50.5%) 0 0/64px 110px,linear-gradient(150deg,transparent 48.5%,#7c5e153b 49%,#7c5e153b 50%,transparent 50.5%) 0 0/64px 110px,linear-gradient(90deg,transparent 48.5%,#7c5e153b 49%,#7c5e153b 50%,transparent 50.5%) 0 0/64px 110px}
+.patterned::before{left:0;mask-image:linear-gradient(to right,#000,transparent)}
+.patterned::after{right:0;mask-image:linear-gradient(to left,#000,transparent)}
+.menu-content{max-width:1120px}
+.section-title{justify-content:center;text-align:center;border-block:1px solid #b18a21;padding-block:24px;margin-bottom:36px}
+.section-title h2,.section-heading h2,.version-3 .section-title h2,.version-3 .section-heading h2{color:#ffca00;font-size:clamp(30px,3.2vw,44px);letter-spacing:.1em}
+.dish-strip{gap:0;padding-bottom:10px;margin-bottom:42px;scrollbar-width:thin;scrollbar-color:#806414 #13110b;scroll-snap-type:x proximity}
+.dish-strip figure{flex:0 0 150px;background:#000}
+.dish-strip img{width:150px;height:150px}
+.dish-strip figcaption{font-size:14px;text-align:center;padding:0 8px;margin:10px 0 6px;color:#f1dfa2}
+.menu-heading{margin:30px 0 24px}
+.menu-heading h3{font-size:24px;color:#ffca00}
+.menu-heading p{font-size:15px;color:var(--muted)}
+.menu-pair{max-width:1020px;gap:36px}
+.spirits{margin:70px 0 80px}
+.drinks-section{margin-top:70px}
+.drinks-section>.section-heading{text-align:center;border-block:1px solid #8d6d20;padding:22px 0;margin-bottom:32px}
+.details-body{padding:0}
+.feature-poster{max-width:600px}
+.poster-trio{gap:24px;max-width:1080px;margin:auto}
+.wine>.section-heading{text-align:center;border-block:1px solid #8d6d20;padding:22px 0;margin-bottom:24px}
+.wine__lead{text-align:center;font-size:18px;color:#f1dfa2;margin-bottom:46px}
+.wine-grid{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.wine-card{display:grid;grid-template-columns:1fr;gap:0;text-align:center}
+.wine-card h3{font-size:27px;min-height:76px;margin:0 0 18px;display:flex;align-items:center;justify-content:center;color:#ffca00;line-height:1.4}
+.bottle-stage{position:relative;height:370px;width:100%;margin:0 auto 30px;overflow:hidden}
+.wine-card .bottle-stage img{position:absolute;max-width:none;width:auto;object-fit:contain;left:50%;transform:translateX(-50%);margin:0}
+.wine-card .bottle-stage img[src*="panamerared"]{height:386px;bottom:-13px}
+.wine-card .bottle-stage img[src*="panamerawhite"]{height:397px;bottom:-10px}
+.wine-card__copy{font-size:16px;line-height:1.9;max-width:430px;margin:auto;color:#eee5c6;text-align:left}
+.wine-card__copy strong{color:#ffca00}
+.wine-card__copy p{margin-bottom:22px}
+.wine-card__price{font-size:20px;font-weight:600;line-height:1.9;color:#ffca00}
+.wine__note{font-size:16px;line-height:1.9;text-align:center;color:#f1dfa2;padding-top:28px}
+.visit{padding-top:65px}
+.visit-copy p{font-size:16px}
+.text-link{font-size:16px;max-width:360px}
+.site-footer{background:#000;color:#ffca00;border-top:2px solid #a48016}
+.footer-inner{padding-block:48px;gap:24px 70px}
+.contact-block p{font-size:16px;line-height:1.9}
+.footer-logo{display:block;width:220px;background:#000}
+.hours-list{font-size:16px;line-height:1.9}
+.hours-block h2{font-size:26px}
+.hours-row{border-color:#584616}
+.social-links .icon-cut{fill:#000}
+.copyright{border-color:#584616;background:#000;color:#ffca00;font-size:13px}
+.archive{font-size:14px}
+.version-3 .intro{border-bottom:1px solid #594719}
+.version-3 .patterned::before,.version-3 .patterned::after{opacity:.9}
+.version-3 .section-title,.version-3 .drinks-section>.section-heading,.version-3 .wine>.section-heading{background:#ffca00;border-color:#ffca00;padding-inline:16px}
+.version-3 .section-title h2,.version-3 .section-heading h2{color:#000}
+@media(max-width:1050px){.craft__inner{height:460px}.craft__message{top:135px}.ingredients__inner{gap:45px;padding-block:48px}.wine-grid{gap:40px}.wine-card h3{font-size:25px}.wine-card__copy{font-size:16px}.footer-inner{gap:32px}.intro-copy p,.version-3 .intro-copy p{font-size:16px}}
+@media(max-width:800px){.craft__inner{height:390px}.craft__message{top:85px;left:4%;width:46%}.craft__hands{width:49%}.craft__plate{width:58%;bottom:16px}.photo-band{height:280px}.ingredients__inner{gap:32px}.ingredients__mark{width:230px}.wine-grid{grid-template-columns:1fr 1fr;gap:28px}.wine-card h3{font-size:23px}.bottle-stage{height:310px}.wine-card .bottle-stage img[src*="panamerared"]{height:324px;bottom:-11px}.wine-card .bottle-stage img[src*="panamerawhite"]{height:333px;bottom:-8px}.wine-card__copy{font-size:16px}.wine__lead{font-size:16px}.contact-block p,.hours-list{font-size:16px}.visit-copy p,.text-link{font-size:15px}.footer-logo{display:block;width:180px}.menu-heading{align-items:center}.menu-heading p{font-size:14px}}
+@media(max-width:560px){.intro-copy p,.version-3 .intro-copy p{font-size:16px}.craft__inner{display:grid;grid-template-columns:1fr;position:relative;height:auto;padding:28px 22px 34px;gap:14px}.craft__message,.craft__hands,.craft__plate{position:static;width:100%;max-width:100%;margin:0;align-self:center}.craft__message{grid-row:1;padding-block:5px 12px}.craft__hands{grid-row:2;width:86%;justify-self:end}.craft__plate{grid-row:3;margin-top:-30px;z-index:1}.photo-band{height:225px;background-attachment:scroll}.photo-band--gyoza{height:200px}.ingredients__inner{display:flex;flex-direction:column;gap:25px;padding-block:36px}.ingredients__mark{width:185px}.ingredients__copy{width:100%;max-width:420px}.menu-section{padding-block:40px 50px}.section-title{padding-block:19px;margin-bottom:26px}.dish-strip{margin-bottom:26px}.dish-strip figure{flex-basis:125px}.dish-strip img{width:125px;height:125px}.dish-strip figcaption{font-size:13px}.menu-heading h3{font-size:22px}.menu-heading p{font-size:14px}.menu-pair{gap:25px}.spirits{margin-block:48px}.drinks-section{margin-top:45px}.drinks-section>.section-heading,.wine>.section-heading{padding-block:18px}.drinks-section h2{font-size:27px}.poster-trio{gap:25px}.wine-grid{grid-template-columns:1fr;gap:48px}.wine-card h3{font-size:26px;min-height:0;max-width:330px;margin:0 auto 24px}.bottle-stage{height:340px;margin-bottom:25px}.wine-card .bottle-stage img[src*="panamerared"]{height:355px;bottom:-12px}.wine-card .bottle-stage img[src*="panamerawhite"]{height:365px;bottom:-9px}.wine-card__copy{font-size:16px;line-height:1.95;max-width:370px}.wine-card__price{font-size:20px}.wine__lead{font-size:16px;margin-bottom:32px}.wine__note{font-size:15px}.visit{padding-top:38px}.visit-copy p,.text-link{font-size:16px}.footer-inner{padding-block:34px}.hours-list,.contact-block p{font-size:15px}.hours-row{grid-template-columns:1fr 1fr;gap:10px}.archive{font-size:12px}.archive details{max-width:65%}.patterned::before,.patterned::after{width:25px;opacity:.5}}
+@media(prefers-reduced-motion:reduce){.photo-band{background-attachment:scroll}}
+/* El efecto también funciona en móviles que no admiten background-attachment: fixed. */
+.photo-band--shop{--photo:url('assets/shop.webp')}
+.photo-band--gyoza{--photo:url('assets/gyozas.webp')}
+@media(max-width:560px){
+ .photo-band{position:relative;overflow:hidden;background-image:none}
+ .photo-band::before{content:"";position:absolute;inset:-55px 0;background-image:var(--photo);background-size:cover;background-position:center;transform:translate3d(0,var(--parallax-shift,0px),0);will-change:transform}
 }
-
-* { box-sizing: border-box; }
-
-html { scroll-behavior: smooth; }
-
-body {
-  margin: 0;
-  overflow-x: hidden;
-  background: var(--black);
-  color: var(--white);
-  font-family: var(--font-sans);
-  line-height: 1.75;
+@media(prefers-reduced-motion:reduce){.photo-band::before{transform:none;will-change:auto}}
+/* Acceso sin duplicar los datos del footer: el mapa original integrado. */
+.map-embed{height:380px;width:100%;background:#171717;border-top:2px solid #b18a21;scroll-margin-top:96px}
+.map-embed iframe{display:block;width:100%;height:100%;border:0}
+.footer-inner>.address-row{grid-column:1/-1;display:flex;align-items:baseline;gap:14px;margin:0 0 8px;font-size:16px;line-height:1.8}
+.address-row>svg{width:20px;height:22px;flex:0 0 20px;align-self:flex-start;margin-top:3px}
+.footer-address{white-space:nowrap}
+.address-building{white-space:nowrap}
+@media(max-width:800px){.footer-address{white-space:normal}.footer-inner>.address-row{font-size:15px}.map-embed{height:330px;scroll-margin-top:78px}}
+@media(max-width:560px){.map-embed{height:300px}.footer-inner>.address-row{font-size:14px;gap:12px}}
+/* Fondo geométrico dorado, íntegramente CSS.
+   El centro oscuro protege el contraste; la trama aparece en los márgenes. */
+:root{
+ --gold-line:rgba(207,159,44,.22);
+ --gold-dot:rgba(236,188,63,.42);
+ --geometry:
+  linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 8%,rgba(0,0,0,.93) 27%,#000 40%,#000 60%,rgba(0,0,0,.93) 73%,rgba(0,0,0,.18) 92%,transparent 100%),
+  radial-gradient(circle,var(--gold-dot) 1.15px,transparent 1.65px),
+  repeating-linear-gradient(60deg,transparent 0 81px,var(--gold-line) 81px 82px,transparent 82px 164px),
+  repeating-linear-gradient(120deg,transparent 0 81px,var(--gold-line) 81px 82px,transparent 82px 164px),
+  repeating-linear-gradient(0deg,transparent 0 93px,rgba(207,159,44,.12) 93px 94px,transparent 94px 188px);
 }
-
-img { display: block; max-width: 100%; }
-a { color: inherit; }
-
-.hero {
-  min-height: 430px;
-  display: grid;
-  place-items: start center;
-  padding: 14px 24px 36px;
-  background: #000;
-  text-align: center;
-}
-
-.hero__inner { width: min(520px, 100%); }
-.hero__logo { width: 380px; margin: 0 auto 2px; }
-
-.hero__nav {
-  display: flex;
-  justify-content: center;
-  gap: 28px;
-  margin: -4px 0 18px;
-  color: var(--gold);
-  font-size: 16px;
-  font-weight: 700;
-  letter-spacing: .12em;
-}
-
-.hero__nav a,
-.social-links a { text-decoration: none; }
-
-.social-links {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 22px;
-}
-
-.social-links a {
-  display: grid;
-  width: 26px;
-  height: 26px;
-  place-items: center;
-}
-
-.social-links svg {
-  width: 100%;
-  height: 100%;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.9;
-}
-
-.social-links .icon-fill { fill: currentColor; stroke: none; }
-.social-links .icon-cut { fill: var(--black); stroke: none; }
-.hero .social-links { color: var(--gold); margin-bottom: 24px; }
-
-.shop-button {
-  width: min(390px, 100%);
-  min-height: 54px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  border-radius: 12px;
-  background: var(--gold);
-  color: var(--ink);
-  font-family: var(--font-sans);
-  font-size: 16px;
-  font-weight: 800;
-  letter-spacing: .03em;
-  text-decoration: none;
-  transition: transform .2s ease, background-color .2s ease;
-}
-
-.shop-button:hover { background: #ffda3b; transform: translateY(-2px); }
-.shop-button:focus-visible, a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
-.shop-button svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
-
-.geometric-band,
-.pattern-section {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  background-color: #07080b;
-}
-
-.geometric-band::before,
-.pattern-section::before,
-.pattern-section::after {
-  position: absolute;
-  z-index: -1;
-  content: "";
-  pointer-events: none;
-}
-
-.geometric-band::before {
-  inset: 0;
-  background: radial-gradient(circle, rgba(147, 105, 0, .62) 0 2px, transparent 2.6px) left top / 18px 18px;
-  clip-path: polygon(0 0, 18% 0, 18% 100%, 0 100%, 0 0, 100% 0, 100% 100%, 82% 100%, 82% 0);
-}
-
-.certificate {
-  height: 258px;
-  display: grid;
-  place-items: center;
-  border-top: 1px solid #22242b;
-  border-bottom: 1px solid #22242b;
-}
-
-.certificate img { width: 190px; border: 5px solid #fff; box-shadow: 0 12px 30px #000; }
-
-.craft { background: #000; }
-.craft__inner { position: relative; height: 600px; max-width: 1480px; margin: auto; overflow: hidden; }
-.craft__message { position: absolute; z-index: 2; top: 180px; left: 4%; width: 42%; }
-.craft__hands { position: absolute; z-index: 1; top: 0; right: -3%; width: 50%; }
-.craft__plate { position: absolute; right: -4%; bottom: 15px; width: 48%; }
-
-.shop-photo {
-  height: 320px;
-  background: #0a0a0a url("assets/shop.webp") center 58% / cover no-repeat fixed;
-}
-
-.ingredients { background: #020202; }
-.ingredients__inner {
-  min-height: 330px;
-  max-width: 1120px;
-  margin: auto;
-  padding: 38px 30px 32px;
-  display: grid;
-  grid-template-columns: .8fr 1.3fr;
-  align-items: center;
-  gap: 52px;
-}
-
-.ingredients__mark { width: 340px; justify-self: end; }
-.ingredients__copy { width: min(580px, 100%); }
-.ingredients__gyoza {
-  height: 360px;
-  background: url("assets/gyozas.webp") center 49% / cover no-repeat fixed;
-}
-
-.pattern-section {
-  border-top: 4px solid var(--gold-deep);
-}
-
-.pattern-section::before {
-  inset: 0;
-  opacity: .72;
-  background: radial-gradient(circle, rgba(145, 104, 0, .72) 0 2px, transparent 2.5px) left top / 20px 20px;
-  clip-path: polygon(0 0, 14% 0, 14% 100%, 0 100%, 0 0, 100% 0, 100% 100%, 86% 100%, 86% 0);
-}
-
-.pattern-section::after {
-  display: none;
-}
-
-.section-inner { width: min(var(--content), calc(100% - 48px)); margin: auto; padding: 66px 0 100px; }
-
-.section-heading {
-  position: relative;
-  min-height: 104px;
-  display: grid;
-  place-items: center;
-  margin: 0 auto 34px;
-  color: var(--gold);
-}
-
-.section-heading::before,
-.section-heading::after {
-  position: absolute;
-  left: 8%;
-  right: 8%;
-  height: 2px;
-  background: var(--gold-deep);
-  content: "";
-}
-
-.section-heading::before { top: 18px; }
-.section-heading::after { bottom: 18px; }
-
-.section-heading h1,
-.section-heading h2 {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: clamp(32px, 4.2vw, 54px);
-  line-height: 1.15;
-  letter-spacing: .12em;
-}
-
-.section-heading--small { margin-top: 66px; }
-.section-heading--small h2 { font-size: clamp(27px, 3vw, 40px); }
-
-.section-heading--frame { width: min(860px, 92%); }
-.section-heading--frame::before,
-.section-heading--frame::after { left: 0; right: 0; }
-
-.dish-carousel {
-  position: relative;
-  width: min(930px, 100%);
-  margin: 0 auto 58px;
-}
-
-.dish-strip {
-  --carousel-item-width: calc(100% / 6);
-  width: 100%;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: var(--carousel-item-width);
-  column-gap: 0;
-  overflow-x: auto;
-  overscroll-behavior-inline: contain;
-  scroll-behavior: smooth;
-  scroll-snap-type: inline mandatory;
-  scrollbar-width: none;
-  border: 0;
-  background: #000;
-  box-shadow: 0 14px 34px #000;
-}
-
-.dish-strip::-webkit-scrollbar { display: none; }
-.dish-strip img { width: 100%; aspect-ratio: 1; object-fit: cover; scroll-snap-align: start; border: 0; }
-
-.menu-pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: start;
-  gap: 28px;
-  width: min(1040px, 100%);
-  margin: auto;
-}
-
-.menu-zoom {
-  display: block;
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  box-shadow: 0 16px 44px rgba(0, 0, 0, .72);
-  cursor: zoom-in;
-  transition: transform .2s ease, box-shadow .2s ease;
-}
-
-.menu-zoom:hover { transform: translateY(-3px); box-shadow: 0 20px 50px rgba(0, 0, 0, .82); }
-.menu-zoom:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
-.menu-zoom img { width: 100%; }
-
-.feature-poster { width: min(620px, 100%); margin: auto; }
-
-.poster-trio {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  align-items: start;
-  gap: 26px;
-  width: min(1080px, 100%);
-  margin: auto;
-}
-
-.menu-lightbox {
-  max-width: 96vw;
-  max-height: 96vh;
-  padding: 0;
-  border: 0;
-  overflow: visible;
-  background: transparent;
-}
-
-.menu-lightbox::backdrop { background: rgba(0, 0, 0, .92); backdrop-filter: blur(3px); }
-.menu-lightbox__image { max-width: 94vw; max-height: 92vh; object-fit: contain; box-shadow: 0 20px 70px #000; }
-.menu-lightbox__close {
-  position: absolute;
-  z-index: 1;
-  top: 10px;
-  right: 10px;
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  padding: 0;
-  border: 2px solid var(--gold);
-  border-radius: 50%;
-  background: rgba(0, 0, 0, .86);
-  color: var(--gold);
-  cursor: pointer;
-}
-.menu-lightbox__close svg { width: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
-.menu-lightbox__close:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-body:has(.menu-lightbox[open]) { overflow: hidden; }
-
-.wine { padding-top: 12px; color: var(--gold); text-align: center; }
-.wine__lead { margin: -12px auto 50px; font-size: 18px; letter-spacing: .08em; }
-.wine-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; width: min(1060px, 100%); margin: auto; }
-.wine-card { display: grid; grid-template-columns: 220px 1fr; grid-template-rows: auto 1fr; align-items: end; column-gap: 30px; text-align: left; }
-.wine-card h3 { grid-column: 1 / -1; min-height: 70px; margin: 0 0 24px; font-family: var(--font-sans); font-size: clamp(18px, 2vw, 27px); line-height: 1.3; text-align: center; }
-.wine-card img { grid-column: 1; grid-row: 2; width: 220px; height: 520px; max-width: none; justify-self: center; object-fit: contain; filter: drop-shadow(0 20px 18px rgba(0, 0, 0, .65)); }
-.wine-card__bottle--red { transform: scale(.94); }
-.wine-card__copy { grid-column: 2; grid-row: 2; align-self: center; color: #e6b000; font-family: var(--font-sans); font-size: 14px; line-height: 1.78; }
-.wine-card__copy p { margin: 0 0 20px; }
-.wine-card__price { font-size: 17px; font-weight: 800; }
-.wine__note { max-width: 920px; margin: 48px auto 0; padding: 22px 0 0; border-top: 1px solid rgba(255, 202, 0, .62); font-size: 17px; font-weight: 700; }
-
-.map { height: 344px; background: #e9e9e9; border-top: 10px solid #090909; }
-.map iframe { display: block; width: 100%; height: 100%; border: 0; }
-
-.site-footer { background: var(--gold); color: #000; }
-.footer-inner {
-  max-width: 1320px;
-  margin: auto;
-  padding: 36px 48px 24px;
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(360px, .8fr);
-  grid-template-areas: "contact hours" "social social";
-  align-items: center;
-  gap: 18px 80px;
-}
-
-.contact-block { grid-area: contact; }
-.contact-block p { display: flex; align-items: center; gap: 20px; margin: 0 0 18px; font-family: var(--font-sans); font-size: 16px; font-weight: 700; }
-.contact-block p svg { flex: 0 0 auto; width: 30px; height: 30px; }
-.contact-block a { text-decoration: none; }
-.contact-block .footer-logo { width: 320px; margin: 20px auto 0; }
-
-.hours-block { grid-area: hours; width: 100%; max-width: 450px; display: grid; grid-template-columns: 32px 1fr; gap: 16px; align-items: start; justify-self: center; padding: 22px 26px; font-family: var(--font-sans); }
-.hours-block__icon { width: 30px; margin-top: 3px; fill: none; stroke: #000; stroke-width: 2; }
-.hours-block h2 { margin: 0 0 12px; font-size: 24px; line-height: 1.3; }
-.hours-list { margin: 0; font-size: 15px; }
-.hours-row { display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; padding: 9px 0; }
-.hours-row dt { font-weight: 800; }
-.hours-row dd { margin: 0; line-height: 1.65; }
-.footer-social { grid-area: social; justify-self: center; color: #000; }
-.footer-social a { width: 29px; height: 29px; }
-.footer-social .icon-cut { fill: var(--gold); }
-.copyright { min-height: 36px; display: grid; place-items: center; background: #050505; color: var(--gold); font-size: 10px; letter-spacing: .12em; }
-
-@media (max-width: 800px) {
-  .hero { min-height: 350px; padding: 10px 20px 30px; }
-  .hero__logo { width: min(300px, 88vw); }
-  .hero__nav { gap: 18px; font-size: 14px; }
-  .shop-button { min-height: 48px; font-size: 14px; }
-  .certificate { height: 190px; }
-  .certificate img { width: 142px; }
-  .craft__inner { height: 400px; }
-  .craft__message { top: 120px; left: 6%; width: 50%; }
-  .craft__hands { right: -13%; width: 72%; }
-  .craft__plate { right: -16%; bottom: 12px; width: 72%; }
-  .shop-photo { height: 230px; }
-  .ingredients__inner { min-height: 270px; grid-template-columns: .8fr 1.2fr; gap: 20px; padding: 30px 22px; }
-  .ingredients__mark { width: 240px; }
-  .ingredients__gyoza { height: 250px; }
-  .section-inner { width: min(100% - 28px, var(--content)); padding: 48px 0 72px; }
-  .dish-carousel { width: min(100%, 760px); }
-  .dish-strip { --carousel-item-width: calc(100% / 4); }
-  .menu-pair { gap: 14px; }
-  .poster-trio { gap: 12px; }
-  .wine-grid { grid-template-columns: 1fr; gap: 64px; width: min(560px, 100%); }
-  .wine-card { grid-template-columns: 1fr; display: block; text-align: center; }
-  .wine-card h3 { min-height: 50px; margin-bottom: 12px; }
-  .wine-card img { height: 360px; margin: 0 auto 24px; }
-  .wine-card__copy { font-size: 14px; line-height: 1.75; }
-  .map { height: 280px; }
-  .footer-inner { padding: 30px 30px 24px; grid-template-columns: 1fr; grid-template-areas: "contact" "hours" "social"; gap: 20px; justify-items: center; }
-  .contact-block { width: 100%; display: grid; justify-items: center; }
-  .contact-block p { justify-content: center; font-size: 14px; text-align: center; }
-  .contact-block .footer-logo { order: -1; width: min(250px, 64%); margin: 0 auto 20px; }
-  .hours-block { max-width: 420px; }
-}
-
-@media (max-width: 520px) {
-  .hero { min-height: 300px; padding-top: 4px; }
-  .hero__logo { width: 220px; }
-  .hero__nav { gap: 12px; margin-top: -2px; margin-bottom: 13px; font-size: 13px; letter-spacing: .04em; }
-  .hero .social-links { margin-bottom: 15px; }
-  .social-links { gap: 15px; }
-  .social-links a { width: 21px; height: 21px; }
-  .shop-button { width: 300px; max-width: 88vw; min-height: 42px; border-radius: 8px; font-size: 13px; }
-  .certificate { height: 162px; }
-  .certificate img { width: 118px; border-width: 3px; }
-  .craft__inner { height: 350px; }
-  .craft__message { top: 115px; left: 5%; width: 58%; }
-  .craft__hands { right: -16%; width: 78%; }
-  .craft__plate { right: -19%; bottom: 20px; width: 82%; }
-  .shop-photo { height: 170px; }
-  .ingredients__inner { min-height: 220px; padding: 20px 14px; gap: 12px; }
-  .ingredients__mark { width: 165px; }
-  .ingredients__copy { max-height: 145px; width: auto; }
-  .ingredients__gyoza { height: 190px; }
-  .section-heading { min-height: 78px; margin-bottom: 22px; }
-  .section-heading::before { top: 11px; }
-  .section-heading::after { bottom: 11px; }
-  .section-heading h1 { font-size: 28px; }
-  .section-heading--small { margin-top: 42px; }
-  .section-heading--small h2 { font-size: 21px; }
-  .dish-carousel { width: 100%; margin-bottom: 36px; }
-  .dish-strip { --carousel-item-width: calc(100% / 3); }
-  .menu-pair { width: min(420px, 100%); grid-template-columns: 1fr; gap: 22px; }
-  .feature-poster { width: 76%; }
-  .poster-trio { width: min(380px, 100%); grid-template-columns: 1fr; gap: 22px; }
-  .wine__lead { max-width: 340px; margin: -7px auto 32px; font-size: 15px; line-height: 1.75; letter-spacing: .03em; }
-  .wine-grid { gap: 48px; }
-  .wine-card h3 { min-height: 46px; font-size: 19px; }
-  .wine-card img { height: 250px; margin-bottom: 16px; }
-  .wine-card__copy { max-width: 350px; margin-inline: auto; font-size: 15px; line-height: 1.8; }
-  .wine-card__copy p { margin-bottom: 18px; }
-  .wine-card__price { font-size: 17px; }
-  .wine__note { max-width: 350px; margin-top: 40px; padding: 20px 10px 0; font-size: 15px; line-height: 1.75; }
-  .map { height: 214px; border-top-width: 6px; }
-  .footer-inner { padding: 24px 18px 20px; gap: 16px; }
-  .contact-block p { width: min(340px, 100%); gap: 10px; margin-bottom: 11px; font-size: 13px; line-height: 1.55; }
-  .contact-block p svg { width: 23px; height: 23px; }
-  .contact-block .footer-logo { width: 190px; margin-bottom: 16px; }
-  .hours-block { width: min(340px, 100%); grid-template-columns: 26px 1fr; gap: 12px; padding: 15px 0; }
-  .hours-block__icon { width: 25px; }
-  .hours-block h2 { margin-bottom: 8px; font-size: 20px; }
-  .hours-list { font-size: 13px; }
-  .hours-row { grid-template-columns: 1.15fr 1fr; gap: 10px; padding: 6px 0; }
-  .footer-social { margin-top: 2px; }
-}
-
-@media (max-width: 360px) {
-  .hero__nav { gap: 8px; font-size: 12px; }
-  .dish-strip { --carousel-item-width: 50%; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .shop-button { transition: none; }
-  .menu-zoom { transition: none; }
-  .dish-strip { scroll-behavior: auto; }
+body{background-color:#000;background-image:var(--geometry);background-size:100% 100%,28px 28px,auto,auto,auto;background-position:center top,0 0,0 0,0 0,0 0;background-attachment:fixed}
+.intro,.version-3 .intro,.craft,.ingredients,.patterned,.site-footer{background-color:transparent}
+.patterned::before,.patterned::after{display:none}
+.intro-photo.brand-stage,.version-1 .intro-photo.brand-stage,.version-3 .intro-photo.brand-stage{background:transparent}
+.footer-logo{background:transparent}
+.copyright{background:rgba(0,0,0,.8)}
+/* Un poco más de dibujo en Impacto, manteniendo el mismo dorado. */
+.version-3{--gold-line:rgba(207,159,44,.28);--gold-dot:rgba(236,188,63,.5)}
+@media(max-width:560px){
+ :root{--geometry:
+  linear-gradient(90deg,transparent 0%,rgba(0,0,0,.85) 14%,#000 30%,#000 70%,rgba(0,0,0,.85) 86%,transparent 100%),
+  radial-gradient(circle,var(--gold-dot) 1px,transparent 1.5px),
+  repeating-linear-gradient(60deg,transparent 0 57px,var(--gold-line) 57px 58px,transparent 58px 116px),
+  repeating-linear-gradient(120deg,transparent 0 57px,var(--gold-line) 57px 58px,transparent 58px 116px)}
+ body{background-size:100% 100%,22px 22px,auto,auto}
 }
